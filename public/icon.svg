@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#115e59"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g transform="translate(256 248)">
+    <polygon points="0,-138 35,-85 98,-98 85,-35 138,0 85,35 98,98 35,85 0,138 -35,85 -98,98 -85,35 -138,0 -85,-35 -98,-98 -35,-85" fill="none" stroke="url(#gold)" stroke-width="14" stroke-linejoin="round" opacity="0.9"/>
+    <path d="M-76 54 L-76 -38 C-40 -52 -16 -46 0 -30 C16 -46 40 -52 76 -38 L76 54 C40 40 16 46 0 62 C-16 46 -40 40 -76 54 Z" fill="#ffffff" opacity="0.96"/>
+    <line x1="0" y1="-30" x2="0" y2="62" stroke="#0f766e" stroke-width="6" stroke-linecap="round"/>
+    <line x1="-54" y1="-12" x2="-18" y2="-4" stroke="#0f766e" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+    <line x1="-54" y1="12" x2="-18" y2="20" stroke="#0f766e" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+    <line x1="18" y1="-4" x2="54" y2="-12" stroke="#0f766e" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+    <line x1="18" y1="20" x2="54" y2="12" stroke="#0f766e" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <text x="256" y="446" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" fill="#fef3c7" letter-spacing="4">DKAB 8</text>
+</svg>
